@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.application.integration
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 47d61d477b11e7f63a1a06fa004a6adfaecc17e840ef245313c60c1c11431bfe
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
